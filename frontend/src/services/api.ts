@@ -2,8 +2,8 @@ import { CheckInPayload, SupportPayload, LetterData, CheckInRecord, SupportRecor
 import { createClient } from '@supabase/supabase-js';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:4000/api';
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
+const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL || 'https://fwtdhyxdpifgirdqauhn.supabase.co';
+const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ3dGRoeXhkcGlmZ2lyZHFhdWhuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ5ODY3MTcsImV4cCI6MjEwMDU2MjcxN30.o35ErX1uyiohWRNmVeHJQbUoFMFckX_V_swZDj56ld0';
 
 export const directSupabase = (SUPABASE_URL && SUPABASE_ANON_KEY)
   ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
